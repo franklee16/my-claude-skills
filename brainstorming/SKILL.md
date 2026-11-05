@@ -1,6 +1,6 @@
 ---
 name: brainstorming
-description: "You MUST use this before any creative work - creating features, building components, adding functionality, or modifying behavior. Explores user intent, requirements and design before implementation."
+description: "Explores user intent, requirements, and design before implementation, through collaborative dialogue. Use when the user asks to brainstorm, explore design options, or think through requirements for something new. Not for routine edits, well-specified tasks, or quick questions."
 ---
 
 # Brainstorming Ideas Into Designs
