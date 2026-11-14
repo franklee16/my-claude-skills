@@ -1,0 +1,23 @@
+{
+  "date": "2026-11-11",
+  "scope": "global",
+  "lockFile": "C:\\Users\\frank\\.agents\\.skill-lock.json",
+  "lockFound": true,
+  "command": "npx skills add https://github.com/Wind-Alice/AliceMarket.git --skill wind-mcp-skill -y -g",
+  "method": "add",
+  "sourceType": "github",
+  "updatedAt": "2026-11-11T13:22:13.577Z",
+  "status": "success",
+  "finishedAt": "2026-11-11T13:22:13.573Z",
+  "exitCode": 0,
+  "usedFallback": true,
+  "fallbackReason": "remote changed but update did not change local files",
+  "error": null,
+  "remoteHead": "ab8fa4cfc7904fa28d2a7297cd293d192eda3b5e",
+  "remoteChanged": true,
+  "lastAppliedRemoteHead": "ab8fa4cfc7904fa28d2a7297cd293d192eda3b5e",
+  "changed": false,
+  "beforeHash": "3bbcdca9f71a2cca8e314363bb09647c138339bcecbae7cc04870cdfa98475bd",
+  "afterHash": "3bbcdca9f71a2cca8e314363bb09647c138339bcecbae7cc04870cdfa98475bd",
+  "output": "                                                       │\n│                                                                              │\n├──────────────────────────────────────────────────────────────────────────────╯\n│\n◇  Security Risk Assessments ────────────────────────────────────╮\n│                                                                │\n│                  Gen               Socket            Snyk      │\n│  wind-mcp-skill  Safe              0 alerts          Low Risk  │\n│                                                                │\n│  Details: https://skills.sh/Wind-Alice/AliceMarket             │\n│                                                                │\n├────────────────────────────────────────────────────────────────╯\n\u001b[?25l│\n\u001b[1G\u001b[J◒  Installing skills…\u001b[1G\u001b[J◐  Installing skills…\u001b[1G\u001b[J◓  Installing skills…\u001b[1G\u001b[J◑  Installing skills…\u001b[1G\u001b[J◒  Installing skills…\u001b[1G\u001b[J◐  Installing skills…\u001b[1G\u001b[J◓  Installing skills…\u001b[1G\u001b[J◑  Installing skills…\u001b[1G\u001b[J◒  Installing skills….\u001b[1G\u001b[J◐  Installing skills….\u001b[1G\u001b[J◓  Installing skills….\u001b[1G\u001b[J◑  Installing skills….\u001b[1G\u001b[J◒  Installing skills….\u001b[1G\u001b[J◐  Installing skills….\u001b[1G\u001b[J◇  Installation complete\n\u001b[?25h\n│\n◇  Installed 1 skill ─────────────────────────────────────────────────────────╮\n│                                                                             │\n│  ✓ ~\\.agents\\skills\\wind-mcp-skill                                          │\n│    universal: Codex, Droid, GitHub Copilot, Kilo Code, Kimi Code CLI +14    │\n│  more                                                                       │\n│    symlinked: AiderDesk, AstrBot, Autohand Code CLI, Augment, IBM Bob +43   │\n│  more                                                                       │\n│                                                                             │\n├─────────────────────────────────────────────────────────────────────────────╯\n\n│\n└  Done!  Review skills before use; they run with full agent permissions."
+}
