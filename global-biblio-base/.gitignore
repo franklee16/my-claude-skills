@@ -1,0 +1,3 @@
+# Local-only: holds this machine's registered email alongside the upstream gateway secret.
+# The skills repo is public, so this file must never be committed.
+config.json
